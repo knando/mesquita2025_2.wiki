@@ -4,6 +4,8 @@ Descrição: Este caso de uso descrever as operações de consulta, inserção e
 
 Pré-condições: Ator tem que estar autenticado no sistema.
 
+Ator principal: Secretário(a)
+
 ### Fluxo principal
 
 1. Ator  clica na opção de mensalidades.
