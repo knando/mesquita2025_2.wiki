@@ -2,13 +2,13 @@
 <hr>
 
 Casos de Uso:
-+ CdU01: Login
-+ CdU02: Gerenciar usuários
-+ CdU03: Gerenciar aluno
-+ CdU04: Consultar eventos
-+ CdU05: Gerenciar eventos
-+ CdU06: Gerenciar disciplinas
-+ CdU07: Gerenciar turmas
-+ CdU08: Consultar histórico
-+ CdU09: Consultar mensalidades
-+ CdU010: Gerenciar mensalidades
++ CdU01: [Login](https://github.com/knando/mesquita2025_2/wiki/CdU01)
++ CdU02: [Gerenciar usuários](https://github.com/knando/mesquita2025_2/wiki/CdU02)
++ CdU03: [Gerenciar aluno](https://github.com/knando/mesquita2025_2/wiki/CdU03)
++ CdU04: [Consultar eventos](https://github.com/knando/mesquita2025_2/wiki/CdU04)
++ CdU05: [Gerenciar eventos](https://github.com/knando/mesquita2025_2/wiki/CdU05)
++ CdU06: [Gerenciar disciplinas]
++ CdU07: [Gerenciar turmas]
++ CdU08: [Consultar histórico]
++ CdU09: [Consultar mensalidades](https://github.com/knando/mesquita2025_2/wiki/CdU09)
++ CdU010: [Gerenciar mensalidades](https://github.com/knando/mesquita2025_2/wiki/CdU10)
