@@ -1,6 +1,7 @@
 ## Caso de uso 01: Fazer login ### 
 
 Descrição: Este caso de uso descreve as operações de criação, visualização, edição e desativação de cadastros de alunos e colaboradores.
+
 Ator principal: Administrador
 
 ### Fluxo principal
