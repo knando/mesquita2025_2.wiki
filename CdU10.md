@@ -2,9 +2,9 @@
 
 Descrição: Este caso de uso descrever as operações de consulta, inserção e pagamentos de mensalidades dos alunos.
 
-Pré-condições: Ator tem que estar autenticado no sistema.
-
 Ator principal: Secretário(a)
+
+Pré-condições: Ator tem que estar autenticado no sistema.
 
 ### Fluxo principal
 
