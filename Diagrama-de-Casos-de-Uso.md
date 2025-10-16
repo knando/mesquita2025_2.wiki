@@ -1,4 +1,4 @@
-<img style="align:center" width="468" height="462" alt="dcu" src="https://github.com/user-attachments/assets/7e9b434a-36ac-44cd-9cc1-44d30f9d3a47" />  
+<p align="center"><img width="468" height="462" alt="dcu" src="https://github.com/user-attachments/assets/7e9b434a-36ac-44cd-9cc1-44d30f9d3a47" />  
 <hr>
 
 Casos de Uso:
