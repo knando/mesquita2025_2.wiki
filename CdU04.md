@@ -1,4 +1,4 @@
-## Caso de uso 01: Consultar eventos
+## Caso de uso 04: Consultar eventos
 
 Descrição: Este caso de uso descreve o acesso e consulta do usuário comum (não necessariamente logado) a informações referentes a eventos marcado e outros já realizado anteriormente
 
