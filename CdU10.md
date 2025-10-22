@@ -1,6 +1,6 @@
 ### Caso de uso 10: Gerenciar mensalidades 
 
-Descrição: Este caso de uso descrever as operações de consulta, inserção e pagamentos de mensalidades dos alunos.
+Descrição: Este caso de uso descreve as operações de consulta, inserção e pagamentos de mensalidades dos alunos.
 
 Ator principal: Secretário(a)
 
