@@ -13,7 +13,7 @@ Ator principal: anônimo
 
 3: Usuário seleciona a opção compartilhar
 
-4: Sistema retorna uma barra com o link do evento e um botão de “Copiar” ao lado, além de uma série de opções de aplicativos para compartilhamento com mensagem pré definida, como email, whatsapp(....)
+4: Sistema retorna uma barra com o link do evento e um botão de “Copiar” ao lado, além de uma série de opções de aplicativos para compartilhamento com mensagem pré definida por como e-mail.
 
 
 ### Fluxos alternativos
