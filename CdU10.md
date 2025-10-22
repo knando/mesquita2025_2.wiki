@@ -10,7 +10,7 @@ Pré-condições: Ator tem que estar autenticado no sistema.
 
 1. Ator  clica na opção de mensalidades.
 
-2. Sistema redireciona o ator para a aba mensalidades, dentro da aba mensalidades haverá 4 opções de consulta[I01] sendo possível consultar 1 ou mais.
+2. Sistema redireciona o ator para a aba mensalidades, dentro da aba mensalidades haverá 4 opções de consulta[I01] sendo possível consultar 1 ou mais opções.
 
 3. Ator faz a digitação em 1 das opções ou mais para realizar a consulta[E01].
 
