@@ -14,7 +14,7 @@ Pré-condições: Ator tem que estar autenticado no sistema.
 
 3. Ator faz a digitação em 1 das opções ou mais para realizar a consulta[E01].
 
-4. Sistema faz a consulta das informações inseridas e exibe os dados do aluno[I02], e mostra 4 opções as opções seguirão essa respectiva ordem: Inserir pagamento, pagos, vencidos e a vencer.[A01][A02][A03][A04]
+4. Sistema faz a consulta das informações inseridas e exibe os dados do aluno[I02], e mostra 4 botões as opções seguirão essa respectiva ordem: Inserir pagamento, pagos, vencidos e a vencer.[A01][A02][A03][A04]
 
 ### Fluxos alternativos
 #### A01
