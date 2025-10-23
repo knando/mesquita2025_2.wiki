@@ -2,10 +2,10 @@
 
 Descrição: Este caso de uso descreve o acesso e consulta do usuário comum (não necessariamente logado) a informações referentes a eventos marcado e outros já realizado anteriormente
 
+Ator principal: anônimo
 
 ### Fluxo principal
 
-Ator principal: anônimo
 
 1: Ator clica em algum dos cartões de eventos já marcados[E01][I01]
 
