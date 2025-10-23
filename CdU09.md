@@ -10,7 +10,7 @@ Pré-condições: Ator tem que estar autenticado no sistema(CdU03).
 
 1. Ator clica na opção de mensalidades.
 
-2. Sistema exibe a aba mensalidades, dentro da aba mensalidades será exibida 3 opções nessa respectiva ordem: Mensalidades pagas, mensalidade vencidas e mensalidades a vencer [I01][A01][A02].;
+2. Sistema exibe a aba mensalidades, dentro da aba mensalidades será exibida 3 opções nessa respectiva ordem: Mensalidades pagas, mensalidade vencidas e mensalidades a vencer [I01][A01][A02];
 
 3. Ator clica na opção mensalidade pagas;
 
