@@ -25,7 +25,7 @@ Pré-condições: Ator tem que estar autenticado no sistema e acessar os dados d
 #### A01
 1. Na etapa 3 o ator clica no botão inserir pagamentos;
 
-2. Sistema gera um boleto do aluno que está sendo consultado atualmente e com base nos dados de cobrança no banco de dados é gerado um novo boleto e o insere na tabela de a vencer, o boleto gerado segue a ordem cronológica dos boletos anteriores, nesta aba haverá um botão voltar no canto superior esquerdo [E01];
+2. Sistema gera um boleto do aluno que está sendo consultado atualmente e gera um novo boleto e o insere na tabela de a vencer, o boleto gerado segue a ordem cronológica dos boletos anteriores.
 
 #### A02
 1. Na etapa 3 o ator clica no botão de boletos vencidos;
@@ -40,13 +40,14 @@ Pré-condições: Ator tem que estar autenticado no sistema e acessar os dados d
 1. Na etapa 3 o ator clica no botão boletos a vencer;
 
 2. Sistema retorna uma tabela com os boletos a vencer do aluno sendo consultado atualmente, haverá como clicar em algum dos boletos e sistema exibe uma tela com o boleto para pagar;
+
 ## Fluxos de exceção
 #### E01
 1. No passo 2 o sistema identifica que o aluno em questão está desativado e exibe erro...;
 
 ## Interfaces
 #### I01
-A aba mensalidades possui quatro inputs para pesquisa com as respectivas opções de consulta: Matrícula, Curso, Turno e Semestre, abaixo dos inputs deverá ter um espaçamento pois será mostrado uma lista com os alunos com boletos vencidos essa lista terá um limite de 10 pessoas para serem exibidas;
+A aba mensalidades deverá ter uma lista exibindo os alunos com os boletos vencidos, essa lista terá um limite de 10 pessoas para serem exibidas;
 
 #### I02
 Na etapa 4 será exibida estas informações do aluno: nome, matrícula, curso, turno e semestre, abaixo dos dados será exibida uma lista com 4 botões nessa respectiva ordem Inserir pagamento, pagos, vencidos e a vencer.
