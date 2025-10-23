@@ -1,7 +1,11 @@
 ### Caso de uso 08: Consultar histórico
+
 Descrição: Este caso de uso descreve o processo pelo qual o aluno pode consultar seu histórico escolar, incluindo disciplinas cursadas, notas, frequência e situação final.
+
 Ator principal: Aluno
+
 Pré-condições: O ator deve estar autenticado no sistema.
+
 ### Fluxo principal:
 1. Aluno acessa o menu principal e seleciona a opção “Consultar histórico”.
 
