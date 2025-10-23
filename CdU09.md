@@ -31,7 +31,7 @@ Pré-condições: Ator tem que estar autenticado no sistema(CdU03).
 
 4. Sistema exibe uma tela com o boleto para ser pago;
 
-####A02
+#### A02
 1. Na etapa 2 ator clica no botão mensalidades a vencer;
 
 2. Sistema exibe os boletos a vencer em data cronológica;
