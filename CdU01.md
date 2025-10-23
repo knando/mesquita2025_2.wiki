@@ -4,10 +4,10 @@ Descrição: Este caso de uso descreve as operações de autenticação de usuá
 Ator principal: Usuário
 
 ### Fluxo principal
-1: Usuário abre o sistema 
-2: Sistema solicita acesso (nome de usuário e senha)
-3: Usuário informar suas credenciais  [A01]
-4: Sistema valida login e exibe o menu inicial  [E01]
+1. Usuário abre o sistema 
+2. Sistema solicita acesso (nome de usuário e senha)
+3. Usuário informar suas credenciais  [A01]
+4. Sistema valida login e exibe o menu inicial  [E01]
 
 ### Fluxos alternativos
 ##### A01
