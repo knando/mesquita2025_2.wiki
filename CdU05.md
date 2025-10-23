@@ -6,7 +6,7 @@ Ator principal: secretário
 
 Ator secundário: banco de dados
 
-1: Usuário acessa a página descrita na seção de Interface e seleciona a opção de cadastrar evento[A01]([A01 é descrito no CdU04](https://github.com/knando/mesquita2025_2/wiki/CdU04))[A02][I01]
+1: Usuário acessa a página descrita na seção de Interface e seleciona a opção de cadastrar evento[A01][A02][I01]
 
 2: Sistema realiza a reserva do dia (Calendário interativo(com limite do ano letivo vigente) que permite selecionar apenas dias livres) e o bloqueia, além do horário(caixa de texto), para outros eventos. Após isso, o sistema desbloqueia as outras áreas abaixo para inserção de dados. [E01]
 
@@ -30,6 +30,12 @@ Ator secundário: banco de dados
 
 
 ## Fluxo alternativo
+
+##### A00
+
+1: No passo 1 o usuário seleciona um evento;
+
+2: O sistema vai para o passo 4 do [CdU04](https://github.com/knando/mesquita2025_2/wiki/CdU04))
 
 ##### A01
 
