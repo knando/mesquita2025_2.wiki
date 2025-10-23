@@ -18,40 +18,40 @@ O sistema mantém o registro da data e do responsável pela última alteração.
 
 ### Fluxos alternativos
 ##### A01 - Inserir Cadastro
-1: No passo 3 o Ator seleciona Inserir cadastro; 
-2: Sistema exibe um formulário com os campos obrigatórios (nome,data de nascimento, endereço, cargo, ID de usuário, status; (ativo/inativo)) [I02]
-3: Ator preenche os dados e confirma; [E01]
-4: Sistema valida as informações e cria o novo cadastro e o exibe;  [I03]
+1. No passo 3 o Ator seleciona Inserir cadastro; 
+2. Sistema exibe um formulário com os campos obrigatórios (nome,data de nascimento, endereço, cargo, ID de usuário, status; (ativo/inativo)) [I02]
+3. Ator preenche os dados e confirma; [E01]
+4. Sistema valida as informações e cria o novo cadastro e o exibe;  [I03]
 
 ##### A02 – Editar Cadastro
-1- No passo 5 Ator seleciona a opção Editar cadastro;
-2- Sistema exibe o registro selecionado; [I02]
-5- Ator edita os dados necessários e confirma; [E01] 
-6- Sistema valida e atualiza o cadastro e o exibe; [I03]
+1. No passo 5 Ator seleciona a opção Editar cadastro;
+2. Sistema exibe o registro selecionado; [I02]
+5. Ator edita os dados necessários e confirma; [E01] 
+6. Sistema valida e atualiza o cadastro e o exibe; [I03]
 
 ##### A03 – Desativar Cadastro
-1: No passo 5 o Ator seleciona a opção Desativar cadastro;
-2:  Sistema e exibe o registro selecionado com uma janela de confirmação de desativação de cadastro; 
-3: Ator confirma a desativação;
-4: Sistema altera o status do cadastro para inativo e confirma alteração [I03].
+1. No passo 5 o Ator seleciona a opção Desativar cadastro;
+2.  Sistema e exibe o registro selecionado com uma janela de confirmação de desativação de cadastro; 
+3. Ator confirma a desativação;
+4. Sistema altera o status do cadastro para inativo e confirma alteração [I03].
 
 
 
 
 ### Fluxos de Exceção
 ##### E01 – Dados obrigatórios incompletos
-1: No passo 3 o Ator não preenche todos os campos obrigatórios ao inserir/editar cadastro
-2: O sistema emite alerta e retorna ao passo 3.
+1. No passo 3 o Ator não preenche todos os campos obrigatórios ao inserir/editar cadastro
+2. O sistema emite alerta e retorna ao passo 3.
 ##### E02 – Filtros de busca não correspondem a um usuário
-1: No passo 3 o usuário preenche os filtros com dados que não correspondem a um usuário;
-2: O sistema informa “Nenhum cadastro encontrado” e retorna ao passo 5.
+1. No passo 3 o usuário preenche os filtros com dados que não correspondem a um usuário;
+2. O sistema informa “Nenhum cadastro encontrado” e retorna ao passo 5.
 
 
 
 ### Interfaces
-##### I01: Tela de Menu Inicial - Descrição visual da página: visão geral dos usuários cadastrados, com acesso ao filtro de pesquisa por  nome, cargo, ID de usuário, status (ativo/inativo).
-##### I02: Tela de Formulário de Cadastro - Descrição visual da página: criação e edição de cadastros de usuários, com campos obrigatórios identificados e validação dos dados.
-##### I03:Tela de Detalhes do Cadastro - Descrição visual da página: mostrar informações completas dos usuários selecionados, histórico de alterações, com registro de data, usuário responsável e tipo de modificação realizada.
+##### I01 Tela de Menu Inicial - Descrição visual da página: visão geral dos usuários cadastrados, com acesso ao filtro de pesquisa por  nome, cargo, ID de usuário, status (ativo/inativo).
+##### I02 Tela de Formulário de Cadastro - Descrição visual da página: criação e edição de cadastros de usuários, com campos obrigatórios identificados e validação dos dados.
+##### I03 Tela de Detalhes do Cadastro - Descrição visual da página: mostrar informações completas dos usuários selecionados, histórico de alterações, com registro de data, usuário responsável e tipo de modificação realizada.
 
 
 
