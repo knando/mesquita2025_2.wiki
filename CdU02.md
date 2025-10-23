@@ -1,4 +1,4 @@
-## Caso de uso 02: Gerenciar Cadastros ### 
+## Caso de uso 02: Gerenciar Usuários ### 
 
 Descrição: Este caso de uso descreve as operações de criação, visualização, edição e desativação de cadastros de usuários.
 Ator principal: Administrador
@@ -8,12 +8,12 @@ O sistema mantém o registro da data e do responsável pela última alteração.
 
 
 ### Fluxo Principal
-1: Ator autenticado abre o sistema;
-2: Sistema exibe o menu inicial com lista de usuários e critérios de pesquisa (nome, cargo, ID de usuário, status (ativo/inativo))  [I01];
-3: Ator preenche critérios de pesquisa de usuário; [A01]
-4: Sistema exibe os registros correspondentes com informações básicas; [E02].
-5: Ator seleciona a opção visualização de um registro; [A02] [A03].
-6: Sistema exibe o registro correspondente com informações completas.
+1. Ator autenticado abre o sistema;
+2. Sistema exibe o menu inicial com lista de usuários e critérios de pesquisa (nome, cargo, ID de usuário, status (ativo/inativo))  [I01];
+3. Ator preenche critérios de pesquisa de usuário; [A01]
+4. Sistema exibe os registros correspondentes com informações básicas; [E02].
+5. Ator seleciona a opção visualização de um registro; [A02] [A03].
+6. Sistema exibe o registro correspondente com informações completas.
 
 
 ### Fluxos alternativos
