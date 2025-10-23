@@ -25,7 +25,7 @@ Pré-condições: Ator tem que estar autenticado no sistema e acessar os dados d
 #### A01
 1. Na etapa 3 o ator clica no botão inserir pagamentos;
 
-2. Sistema gera um boleto do aluno que está sendo consultado atualmente e gera um novo boleto e o insere na tabela de a vencer, o boleto gerado segue a ordem cronológica dos boletos anteriores.
+2. Sistema gera um boleto do aluno que está sendo consultado atualmente e o insere na tabela de boletos, o boleto gerado segue a ordem cronológica dos boletos anteriores.
 
 #### A02
 1. Na etapa 3 o ator clica no botão de boletos vencidos;
