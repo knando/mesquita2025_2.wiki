@@ -7,33 +7,33 @@ Descrição: Este caso de uso descreve o acesso e consulta do usuário comum (n�
 
 Ator principal: anônimo
 
-1: No passo 1([verificar CdU05](https://github.com/knando/mesquita2025_2/wiki/CdU05)), usuário clica em algum dos cartões de eventos já marcados[E01][I01]
+1: Ator clica em algum dos cartões de eventos já marcados[E01][I01]
 
-2: Sistema abre uma página de tamanho reduzido do evento obscurecendo a página principal sobre a qual se posiciona, expandindo o banner promocional antes mostrado com o título. Ademais, abaixo do banner são mostradas informações mais detalhadas, contendo descrição, participantes, local e horário, e assunto. Por fim, no próximo ao rodapé da página, há duas opções, compartilhar e “Eventos semelhantes”[A01].
+2: Sistema exibe informações do evento [I02] abre uma página de tamanho reduzido do evento obscurecendo a página principal sobre a qual se posiciona, expandindo o banner promocional antes mostrado com o título. Ademais, abaixo do banner são mostradas informações mais detalhadas, contendo descrição, participantes, local e horário, e assunto. Por fim, no próximo ao rodapé da página, há duas opções, compartilhar e “Eventos semelhantes”[A01].
 
-3: Usuário seleciona a opção compartilhar
+3: Usuário seleciona a opção compartilhar [A01];
 
-4: Sistema retorna uma barra com o link do evento e um botão de “Copiar” ao lado, além de uma série de opções de aplicativos para compartilhamento com mensagem pré definida por como e-mail.
+4: Sistema retorna opções para compartilhamento [I03] uma barra com o link do evento e um botão de “Copiar” ao lado, além de uma série de opções de aplicativos para compartilhamento com mensagem pré definida por como e-mail.
 
 
 ### Fluxos alternativos
 
 ##### A01
 
-1: No passo 2 do fluxo principal, Usuário seleciona a opção de “Eventos semelhantes”
+1: No passo 3 do fluxo principal, Usuário seleciona a opção de “Eventos semelhantes”
 
-2: Sistema redireciona a uma página com design semelhante de cartões à página inicial, mas mostrando apenas eventos de cunho semelhante ao do cartão original.
+2: Sistema exibe eventos de cunho semelhante ao do cartão original [I01] redireciona a uma página com design semelhante de cartões à página inicial, mas mostrando apenas eventos de cunho semelhante ao do cartão original.
 
 
 ##### A02
 
-1: No passo 1 do fluxo original([verificar CdU05](https://github.com/knando/mesquita2025_2/wiki/CdU05)), usuário seleciona a opção de “Eventos passados”
+1: No passo 1 do fluxo principal o ator seleciona a opção de “Eventos passados”
 
-2: Sistema redireciona usuário para uma página semelhante a de “Eventos semelhantes” descrita no fluxo alternativo A02, mas demonstrando apenas cartões de eventos já realizados, além de possuir botões a direita que permitem filtrar a época em que os eventos foram realizados.
+2: Sistema exibe apenas cartões de eventos já realizados e botões a direita que permitem filtrar a data em que os eventos foram realizados [I01].
 
 3: Usuário clica em algum dos cartões de algum evento já finalizado.
 
-4: Sistema retorna uma página com informações acerca do evento(Local, participantes…) além de uma ata descrevendo o que foi realizado e os conteúdos abordados.
+4: Sistema retorna ao passo 2.
 
 
 ##### A03
