@@ -34,13 +34,12 @@ Pré-condições: Ator tem que estar autenticado no sistema e acessar os dados d
 
 3. Ator clica em algum boleto dentro da tabela vencidos;
 
-4. Sistema ???
+4. Sistema retorna uma tabela com os boletos vencidos do aluno sendo consultado atualmente, haverá um botão para enviar uma mensagem scriptada de cobrança por E-mail.
 
 #### A03
 1. Na etapa 3 o ator clica no botão boletos a vencer;
 
-2. Sistema retorna uma tabela com os boletos vencidos do aluno sendo consultado atualmente, haverá um botão para enviar uma mensagem scriptada de cobrança por E-mail.
-
+2. Sistema retorna uma tabela com os boletos a vencer do aluno sendo consultado atualmente, haverá como clicar em algum dos boletos e sistema exibe uma tela com o boleto para pagar.
 ## Fluxos de exceção
 #### E01
 1. No passo 2 o sistema identifica que o aluno em questão está desativado e exibe erro...;
