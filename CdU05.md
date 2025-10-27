@@ -1,24 +1,23 @@
 Descrição: Este caso de uso descreve o processo de cadastro de eventos
 
-## Fluxo principal
-
 Ator principal: secretário
 
-Ator secundário: banco de dados
+## Fluxo principal
 
-1: Usuário acessa a página descrita na seção de Interface e seleciona a opção de cadastrar evento[A01][A02][I01]
 
-2: Sistema realiza a reserva do dia (Calendário interativo(com limite do ano letivo vigente) que permite selecionar apenas dias livres) e o bloqueia, além do horário(caixa de texto), para outros eventos. Após isso, o sistema desbloqueia as outras áreas abaixo para inserção de dados. [E01]
+1: Usuário acessa a página e seleciona a opção de cadastrar evento[A01][A02][I01]
 
-3: Usuário determina o tipo de evento(Lista com opções: palestra, evento esportivo, colônia de férias, curso a parte, feira(….)) e membros internos da instituição para participarem da organização do evento.
+2: Sistema realiza a reserva do dia e o bloqueia, além do horário, para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01] [I02]
+
+3: Usuário determina o tipo de evento e membros internos da instituição para participarem da organização do evento.[I03]
 
 4: Sistema prepara o envio de e-mails enunciativos aos membros convocados, mas sem realizar o envio.
 
-5: Usuário realiza a alocação do espaço(lista de espaços disponíveis(Quadra, auditório, salas de aula, peça de teatro)) e materiais(internos da instituição) a serem utilizados no evento, além de uma área de solicitação de materiais necessários(Caixa de texto).
+5: Usuário realiza a alocação do espaço e materiais a serem utilizados no evento, além de uma área de solicitação de materiais necessários.[I04]
 
 6: Sistema bloqueia os espaços alocados e materiais a serem utilizados para aquela data, além de preparar o envio de uma solicitação para adquirir outros materiais pendentes a tesouraria. 
 
-7: Usuário seleciona uma caixa de texto para inserir a descrição do evento, além de uma caixa de anexo de documentos para o roteiro do evento, além de selecionar membros convocados em uma lista.
+7: Usuário insere a descrição do evento, além de anexar os documentos para o roteiro do evento.
 
 8: Sistema prepara o envio do documento para a direção e aos membros convocados selecionados na lista.
 
@@ -35,7 +34,7 @@ Ator secundário: banco de dados
 
 1: No passo 1 o usuário seleciona um evento;
 
-2: O sistema vai para o passo 4 do [CdU04](https://github.com/knando/mesquita2025_2/wiki/CdU04))
+2: O sistema vai para o passo 1 do [CdU04](https://github.com/knando/mesquita2025_2/wiki/CdU04))
 
 ##### A01
 
@@ -43,7 +42,7 @@ Ator – secretário
 
 1: No passo 1 do fluxo original, Usuário seleciona a opção “Gerenciar eventos”
 
-2: Sistema retorna uma página semelhante a de cadastrar eventos, mas com as informações já preenchidas, mas permitindo a edição das informações [A02]
+2: Sistema retorna uma página semelhante a de cadastrar eventos, mas com as informações já preenchidas e permitindo a edição das informações [A02]
 
 3: Usuário clica em salvar informações.
 
@@ -71,3 +70,15 @@ Ator – secretário
 ##### I01
 
 O cabeçalho da página deve ser fixo, tendo um banner da escola e uma faixa com as seguintes opções: Cadastrar evento, Eventos passados, Calendário, Gerenciar eventos, Filtro(…), parcerias; Centralizado à página, deve aparecer uma cadeia de cartões quadrados com um banner de eventos próximos e uma legenda sobreposta na parte inferior com uma pequena transparência, possuindo seu título, data e hora;
+
+##### I02
+
+Calendário interativo(com limite do ano letivo vigente) que permite selecionar apenas dias livres.
+
+##### I03
+
+Lista com opções: palestra, evento esportivo, colônia de férias, curso a parte, feira(…)
+
+##### I04
+
+lista de espaços disponíveis(Quadra, auditório, salas de aula, peça de teatro) e materiais, além de uma caixa de texto para solicitação de materiais adicionais.
