@@ -6,14 +6,13 @@ Ator principal: anônimo
 
 ### Fluxo principal
 
-
 1: Ator clica em algum dos cartões de eventos já marcados[E01][I01]
 
-2: Sistema exibe informações do evento [I02] abre uma página de tamanho reduzido do evento obscurecendo a página principal sobre a qual se posiciona, expandindo o banner promocional antes mostrado com o título. Ademais, abaixo do banner são mostradas informações mais detalhadas, contendo descrição, participantes, local e horário, e assunto. Por fim, no próximo ao rodapé da página, há duas opções, compartilhar e “Eventos semelhantes”[A01].
+2: Sistema exibe informações do evento [I02] [A01].
 
 3: Usuário seleciona a opção compartilhar [A01];
 
-4: Sistema retorna opções para compartilhamento [I03] uma barra com o link do evento e um botão de “Copiar” ao lado, além de uma série de opções de aplicativos para compartilhamento com mensagem pré definida por como e-mail.
+4: Sistema retorna opções para compartilhamento [I03].
 
 
 ### Fluxos alternativos
@@ -22,8 +21,7 @@ Ator principal: anônimo
 
 1: No passo 3 do fluxo principal, Usuário seleciona a opção de “Eventos semelhantes”
 
-2: Sistema exibe eventos de cunho semelhante ao do cartão original [I01] redireciona a uma página com design semelhante de cartões à página inicial, mas mostrando apenas eventos de cunho semelhante ao do cartão original.
-
+2: Sistema exibe eventos de cunho semelhante ao do cartão original [I01]
 
 ##### A02
 
@@ -58,4 +56,13 @@ Ator principal: anônimo
 
 ##### I01
 
-Descrição visual da página: O cabeçalho da página deve ser fixo, tendo um banner da escola e uma faixa com as seguintes opções: Cadastrar evento, Eventos passados, Calendário, Gerenciar eventos, Filtro(…), parcerias; Centralizado à página, deve aparecer uma cadeia de cartões quadrados com um banner de eventos próximos e uma legenda sobreposta na parte inferior com uma pequena transparência, possuindo seu título, data e hora;
+O cabeçalho da página deve ser fixo, tendo um banner da escola e uma faixa com as seguintes opções: Cadastrar evento, Eventos passados, Calendário, Gerenciar eventos, Filtro(…), parcerias; Centralizado à página, deve aparecer uma cadeia de cartões quadrados com um banner de eventos próximos e uma legenda sobreposta na parte inferior com uma pequena transparência, possuindo seu título, data e hora;
+
+
+##### I02
+
+Sistema abre uma página de tamanho reduzido do evento obscurecendo a página principal sobre a qual se posiciona, expandindo o banner promocional antes mostrado com o título. Ademais, abaixo do banner são mostradas informações mais detalhadas, contendo descrição, participantes, local e horário, e assunto. Por fim, no próximo ao rodapé da página, há duas opções, compartilhar e “Eventos semelhantes”
+
+##### I03
+
+uma barra com o link do evento e um botão de “Copiar” ao lado, além de uma série de opções de aplicativos para compartilhamento com mensagem pré definida por como e-mail
