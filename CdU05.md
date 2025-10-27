@@ -7,13 +7,13 @@ Ator principal: secretário
 
 1: Usuário acessa a página e seleciona a opção de cadastrar evento[A01][A02][I01]
 
-2: Sistema realiza a reserva do dia e o bloqueia, além do horário, para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01] [I02]
+2: Sistema realiza a reserva do dia [I02] e o bloqueia, além do horário, para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01] 
 
-3: Usuário determina o tipo de evento e membros internos da instituição para participarem da organização do evento.[I03]
+3: Usuário determina o tipo de evento [I03] e membros internos da instituição para participarem da organização do evento.
 
 4: Sistema prepara o envio de e-mails enunciativos aos membros convocados, mas sem realizar o envio.
 
-5: Usuário realiza a alocação do espaço e materiais a serem utilizados no evento, além de uma área de solicitação de materiais necessários.[I04]
+5: Usuário realiza a alocação do espaço e materiais a serem utilizados [I04] no evento, além de uma área de solicitação de materiais necessários.
 
 6: Sistema bloqueia os espaços alocados e materiais a serem utilizados para aquela data, além de preparar o envio de uma solicitação para adquirir outros materiais pendentes a tesouraria. 
 
