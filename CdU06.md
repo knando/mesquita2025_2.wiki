@@ -1,6 +1,6 @@
 ### Caso de uso 06: Gerenciar disciplinas
 
-Descrição: Este caso de uso descreve as operações de criação, consulta, edição e exclusão de disciplinas no sistema.
+Descrição: Este caso de uso descreve as operações de criação, consulta, edição e desativação de disciplinas no sistema.
 
 Ator principal: Secretário(a)
 
@@ -10,7 +10,7 @@ Pré-condições: O ator deve estar autenticado no sistema.
 Ator acessa o menu principal e seleciona a opção “Gerenciar disciplinas”.
 
 
-1. Sistema exibe uma lista com todas as disciplinas cadastradas e botões para Adicionar, Editar e Excluir [I01].
+1. Sistema exibe uma lista com todas as disciplinas cadastradas e botões para Adicionar, Editar e Desativar [I01].
 
 
 2. Ator seleciona Adicionar disciplina [A01][A02].
@@ -27,7 +27,7 @@ Ator acessa o menu principal e seleciona a opção “Gerenciar disciplinas”.
 
 ### Fluxos alternativos:
 ####  A01
-1. No passo 3, ator seleciona Editar disciplina.
+1. No passo 2, ator seleciona Editar disciplina.
 
 
 2. Sistema exibe formulário com os dados atuais da disciplina escolhida.
@@ -40,16 +40,16 @@ Ator acessa o menu principal e seleciona a opção “Gerenciar disciplinas”.
 
 
 #### A02
-1. No passo 3, ator seleciona Excluir disciplina.
+1. No passo 3, ator seleciona Desativar disciplina.
 
 
-2. Sistema solicita confirmação da exclusão.
+2. Sistema solicita confirmação de desativação.
 
 
 3. Ator confirma.
 
 
-4. Sistema remove o registro da base de dados e atualiza a lista.
+4. Sistema desativa o registro da base de dados e atualiza a lista.
 
 
 ### Fluxos de exceção:
@@ -60,7 +60,7 @@ Ator acessa o menu principal e seleciona a opção “Gerenciar disciplinas”.
 ### Interface (I01):
 Tabela listando disciplinas com colunas Código, Nome, Professor responsável e Carga horária.
 
-Botões Adicionar, Editar e Excluir no topo da tabela.
+Botões Adicionar, Editar e desativar no topo da tabela.
 
 
 
