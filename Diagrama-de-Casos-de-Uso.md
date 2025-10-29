@@ -1,4 +1,5 @@
-<p align="center"><img width="468" height="462" alt="dcu" src="https://github.com/user-attachments/assets/7e9b434a-36ac-44cd-9cc1-44d30f9d3a47" />  
+<p align="center"><img width="468" height="462" alt="ucDiagram" src="https://github.com/user-attachments/assets/56e95fe6-4fc4-45e0-9763-989fb2460962" />
+
 <hr>
 
 Casos de Uso:
