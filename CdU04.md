@@ -36,7 +36,7 @@ Ator principal: anônimo
 
 ##### A03
 
-1: No passo 1 do fluxo original, usuário seleciona a opção de “Calendário”
+1: No passo 1 do fluxo principal, usuário seleciona a opção de “Calendário”
 
 2: Sistema retorna uma lista resumida exibindo o título e data do evento separado por meses.
 
