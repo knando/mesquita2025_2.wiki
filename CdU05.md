@@ -13,7 +13,7 @@ Ator principal: secretário
 
 4: Sistema prepara o envio de e-mails enunciativos aos membros convocados, mas sem realizar o envio.
 
-5: Usuário realiza a alocação do espaço e materiais a serem utilizados [I04] no evento, além de uma área de solicitação de materiais necessários.
+5: Usuário realiza a alocação do espaço[I04] do evento.
 
 6: Sistema bloqueia os espaços alocados e materiais a serem utilizados para aquela data, além de preparar o envio de uma solicitação para adquirir outros materiais pendentes a tesouraria. 
 
@@ -81,4 +81,4 @@ Lista com opções: palestra, evento esportivo, colônia de férias, curso a par
 
 ##### I04
 
-lista de espaços disponíveis(Quadra, auditório, salas de aula, peça de teatro) e materiais, além de uma caixa de texto para solicitação de materiais adicionais.
+lista de espaços disponíveis(Quadra, auditório, salas de aula, peça de teatro)
