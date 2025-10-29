@@ -42,11 +42,15 @@ Ator – secretário
 
 1: No passo 1 do fluxo original, Usuário seleciona a opção “Gerenciar eventos”
 
-2: Sistema retorna uma página semelhante a de cadastrar eventos, mas com as informações já preenchidas e permitindo a edição das informações [A02]
+2: Sistema retorna os eventos marcados
 
-3: Usuário clica em salvar informações.
+3: Usuário seleciona um dos eventos
 
-4: Sistema notifica a direção e os membros do corpo docente envolvido no evento acerca das alterações
+4: Sistema retorna uma página semelhante a de cadastrar eventos, mas com as informações já preenchidas e permitindo a edição das informações [A02]
+
+5: Usuário clica em salvar informações.
+
+6: Sistema notifica a direção e os membros do corpo docente envolvido no evento acerca das alterações
 
 
 ##### A02
