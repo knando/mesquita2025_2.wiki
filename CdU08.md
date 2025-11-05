@@ -44,3 +44,5 @@ Campos de seleção: Ano, Semestre e botão Buscar.
 Tabela com colunas Disciplina, Nota, Frequência, Situação.
 
 Botão Gerar PDF no canto superior direito
+<img width="953" height="411" alt="image" src="https://github.com/user-attachments/assets/b2b3ab15-681b-4e90-b621-fdf44cbc078e" />
+
