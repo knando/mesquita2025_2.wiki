@@ -61,6 +61,8 @@ Ator acessa o menu principal e seleciona a opção “Gerenciar disciplinas”.
 Tabela listando disciplinas com colunas Código, Nome, Professor responsável e Carga horária.
 
 Botões Adicionar, Editar e desativar no topo da tabela.
+<img width="1283" height="515" alt="image" src="https://github.com/user-attachments/assets/fb208d81-d5a4-46d4-878b-1dded05de41a" />
+
 
 
 
