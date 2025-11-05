@@ -43,3 +43,6 @@ Pré-condições: Ator tem que estar autenticado no sistema(CdU03).
 ## Interface
 #### I01
 1. Dentro da aba mensalidades será exibido 3 botões nessa respectiva ordem: Mensalidades pagas, mensalidade vencidas e mensalidades a vencer.
+<img width="416" height="465" alt="image" src="https://github.com/user-attachments/assets/7891436e-109b-4696-afa6-c6b19ac32732" />
+
+
