@@ -46,8 +46,6 @@ Pré-condições: Ator tem que estar autenticado no sistema e acessar os dados d
 1. No passo 2 o sistema identifica que o aluno em questão está desativado e exibe erro...;
 
 ## Interfaces
-#### I01
-A aba mensalidades deverá ter uma lista exibindo os alunos com os boletos vencidos, essa lista terá um limite de 10 pessoas para serem exibidas;
 
-#### I02
+#### I01
 Na etapa 4 será exibida estas informações do aluno: nome, matrícula, curso, turno e semestre, abaixo dos dados será exibida uma lista com 4 botões nessa respectiva ordem Inserir pagamento, pagos, vencidos e a vencer.
