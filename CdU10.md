@@ -18,7 +18,7 @@ Pré-condições: Ator tem que estar autenticado no sistema e acessar os dados d
 
 5. Ator clica em algum boleto dentro da tabela pagos;
 
-4. Sistema exibe a segunda via do boleto clicado [I02];
+4. Sistema exibe a segunda via do boleto clicado;
 
 
 ### Fluxos alternativos
