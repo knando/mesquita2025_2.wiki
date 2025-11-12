@@ -1,13 +1,13 @@
 ## Caso de uso 01: Fazer login ### 
 
-Descrição: Este caso de uso descreve as operações de autenticação de usuários no sistema, permitindo que eles realizem o login por meio da inserção de suas credenciais (usuário e senha).
+Descrição: Este caso de uso descreve as operações de autenticação de usuários no sistema, permitindo que eles realizem o login por meio da inserção de suas credenciais (usuário e senha).  
 Ator principal: Usuário
 
 ### Fluxo principal
 1. Usuário abre o sistema 
 2. Sistema solicita acesso (nome de usuário e senha)
-3. Usuário informar suas credenciais  [A01]
-4. Sistema valida login e exibe o menu inicial  [E01]
+3. Usuário informa suas credenciais [A01]
+4. Sistema valida login e exibe o menu inicial [E01]
 
 ### Fluxos alternativos
 ##### A01
