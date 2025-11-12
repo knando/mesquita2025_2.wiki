@@ -1,73 +1,45 @@
-Descrição: Este caso de uso descreve o processo de cadastro de eventos
-
+Descrição: Este caso de uso descreve o processo de cadastro de eventos  
 Ator principal: secretário
 
 ## Fluxo principal
 
 
-1: Usuário acessa a página e seleciona a opção de cadastrar evento[A01][A02][I01]
-
-2: Sistema realiza a reserva do dia [I02] e o bloqueia, além do horário, para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01] 
-
-3: Usuário determina o tipo de evento [I03] e membros internos da instituição para participarem da organização do evento.
-
-4: Sistema prepara o envio de e-mails enunciativos aos membros convocados, mas sem realizar o envio.
-
-5: Usuário realiza a alocação do espaço[I04] do evento.
-
-6: Sistema bloqueia os espaços alocados e materiais a serem utilizados para aquela data, além de preparar o envio de uma solicitação para adquirir outros materiais pendentes a tesouraria. 
-
-7: Usuário insere a descrição do evento, além de anexar os documentos para o roteiro do evento.
-
-8: Sistema prepara o envio do documento para a direção e aos membros convocados selecionados na lista.
-
-9: Usuário confirma as informações e as salva.
-
-10: Sistema realiza todas as operações de envio, reserva e guarda todas as informações após a confirmação do usuário, além de salvar todas as informações e arquivos em um banco de dados, com o objetivo de manutenção do conceito de atomicidade.
-
-11: Banco de dados retorna acerca do sucesso ou falha do procedimento.
-
+1: Usuário acessa a página e seleciona a opção de cadastrar evento[A01][A02][I01]  
+2: Sistema exibe campos para preenchimento [I02];
+3: Usuário preenche informações básicas e seleciona Data e Horário do evento;
+4: Sistema realiza a reserva do dia e horário, bloqueia para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01]  
+5: Usuário seleciona membros internos da instituição para participação, seleciona o espaço[I04] do evento, insere a descrição do evento e anexa documentos para o roteiro do evento. Usuário clica em salvar.  
+6: Sistema envia e-mail para usuários listados, salva todas as informações e retorna mensagem indicando sucesso [E02].  
 
 ## Fluxo alternativo
-
-##### A00
-
-1: No passo 1 o usuário seleciona um evento;
-
-2: O sistema vai para o passo 1 do [CdU04](https://github.com/knando/mesquita2025_2/wiki/CdU04))
 
 ##### A01
 
 Ator – secretário
 
-1: No passo 1 do fluxo original, Usuário seleciona a opção “Gerenciar eventos”
-
-2: Sistema retorna os eventos marcados
-
-3: Usuário seleciona um dos eventos
-
-4: Sistema retorna uma página semelhante a de cadastrar eventos, mas com as informações já preenchidas e permitindo a edição das informações [A02]
-
-5: Usuário clica em salvar informações.
-
-6: Sistema notifica a direção e os membros do corpo docente envolvido no evento acerca das alterações
-
+1: No passo 1 do fluxo original, Usuário seleciona a opção “Gerenciar eventos”  
+2: Sistema retorna os eventos marcados  
+3: Usuário seleciona um dos eventos  
+4: Sistema retorna uma página semelhante a de cadastrar eventos, mas com as informações já preenchidas e permitindo a edição das informações [A02]  
+5: Usuário clica em salvar informações.  
+6: Sistema notifica a direção e os membros do corpo docente envolvido no evento acerca das alterações  
 
 ##### A02
 
-1: No passo 2 do fluxo alternativo A01, usuário clica no botão "Excluir evento"
-
-2: Sistema retorna uma caixa de texto para o ator descrever os motivos do cancelamento do evento
-
-3: usuário descreve o motivo e confirma o cancelamento
-
+1: No passo 2 do fluxo alternativo A01, usuário clica no botão "Excluir evento"  
+2: Sistema retorna uma caixa de texto para o ator descrever os motivos do cancelamento do evento  
+3: usuário descreve o motivo e confirma o cancelamento  
 4: Sistema notifica a direção e o corpo docente convocado para realização do evento, além de disponibilizar as datas da execução e equipamentos para novos eventos
 
 ## Fluxo de exceção
 
 ##### E01
 
-1: Caso o usuário recarregue a página ou ocorra algum erro de conexão enquanto preenche as informações, as informações da página são limpas a fim da manutenção do conceito de atomicidade.
+1: Caso o usuário recarregue a página ou ocorra algum erro de conexão enquanto preenche as informações, as informações da página são limpas a fim da manutenção do conceito de atomicidade.  
+
+##### E02
+
+1: No passo 6, caso ocorra algum erro ao salvar o usuário é informado e retorna ao passo 5.
 
 ## Interfaces
 
