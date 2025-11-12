@@ -5,7 +5,7 @@ Ator principal: Usuário
 
 ### Fluxo principal
 1. Usuário abre o sistema 
-2. Sistema solicita acesso (nome de usuário e senha)
+2. Sistema solicita acesso (nome de usuário e senha) [I01]
 3. Usuário informa suas credenciais [A01]
 4. Sistema valida login e exibe o menu inicial [E01]
 
@@ -18,3 +18,8 @@ Ator principal: Usuário
 ##### E01
 1. No passo 4 do fluxo principal foi identificado pelo sistema algum dado inválido;
 2. O sistema exibe mensagem de erro sem especificar qual dado está incorreto e retorna ao passo 2 do fluxo principal.
+
+### Interfaces
+##### I01
+<img width="895" height="447" alt="image" src="https://github.com/user-attachments/assets/3e61d3c0-4d4d-4bd7-8839-0a55a286e47b" />
+
