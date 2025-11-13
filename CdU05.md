@@ -7,7 +7,7 @@ Ator principal: secretário
 1: Usuário acessa a página e seleciona a opção de cadastrar evento[A01][A02][I01]  
 2: Sistema exibe campos para preenchimento [I02];  
 3: Usuário preenche informações básicas e seleciona Data e Horário do evento;  
-4: Sistema realiza a reserva do dia e horário, bloqueia para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01]    
+4: Sistema realiza a reserva do dia e horário, bloqueia para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01]  
 5: Usuário seleciona membros internos da instituição para participação, seleciona o espaço[I04] do evento, insere a descrição do evento e anexa documentos para o roteiro do evento. Usuário clica em salvar.  
 6: Sistema envia e-mail para usuários listados, salva todas as informações e retorna mensagem indicando sucesso [E02].  
 
