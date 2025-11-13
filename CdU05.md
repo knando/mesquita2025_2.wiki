@@ -5,9 +5,9 @@ Ator principal: secretário
 
 
 1: Usuário acessa a página e seleciona a opção de cadastrar evento[A01][A02][I01]  
-2: Sistema exibe campos para preenchimento [I02];
-3: Usuário preenche informações básicas e seleciona Data e Horário do evento;
-4: Sistema realiza a reserva do dia e horário, bloqueia para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01]  
+2: Sistema exibe campos para preenchimento [I02];  
+3: Usuário preenche informações básicas e seleciona Data e Horário do evento;  
+4: Sistema realiza a reserva do dia e horário, bloqueia para outros eventos e desbloqueia as outras áreas abaixo para inserção de dados. [E01]    
 5: Usuário seleciona membros internos da instituição para participação, seleciona o espaço[I04] do evento, insere a descrição do evento e anexa documentos para o roteiro do evento. Usuário clica em salvar.  
 6: Sistema envia e-mail para usuários listados, salva todas as informações e retorna mensagem indicando sucesso [E02].  
 
@@ -29,13 +29,13 @@ Ator – secretário
 1: No passo 2 do fluxo alternativo A01, usuário clica no botão "Excluir evento"  
 2: Sistema retorna uma caixa de texto para o ator descrever os motivos do cancelamento do evento  
 3: usuário descreve o motivo e confirma o cancelamento  
-4: Sistema notifica a direção e o corpo docente convocado para realização do evento, além de disponibilizar as datas da execução e equipamentos para novos eventos
+4: Sistema notifica usuários listados no evento, além de disponibilizar as datas para novos eventos
 
 ## Fluxo de exceção
 
 ##### E01
 
-1: Caso o usuário recarregue a página ou ocorra algum erro de conexão enquanto preenche as informações, as informações da página são limpas a fim da manutenção do conceito de atomicidade.  
+1: Caso o usuário recarregue a página ou ocorra algum erro de conexão durante o preenchimento, as informações da página são limpas a fim da manutenção do conceito de atomicidade.  
 
 ##### E02
 
@@ -44,17 +44,13 @@ Ator – secretário
 ## Interfaces
 
 ##### I01
-
+<img width="487" height="482" alt="image" src="https://github.com/user-attachments/assets/206d64c4-c279-4915-8d18-aa702c9a4a63" /><br>
 O cabeçalho da página deve ser fixo, tendo um banner da escola e uma faixa com as seguintes opções: Cadastrar evento, Eventos passados, Calendário, Gerenciar eventos, Filtro(…), parcerias; Centralizado à página, deve aparecer uma cadeia de cartões quadrados com um banner de eventos próximos e uma legenda sobreposta na parte inferior com uma pequena transparência, possuindo seu título, data e hora;
 
 ##### I02
-
-Calendário interativo(com limite do ano letivo vigente) que permite selecionar apenas dias livres.
-
-##### I03
-
-Lista com opções: palestra, evento esportivo, colônia de férias, curso a parte, feira(…)
+<img width="707" height="431" alt="image" src="https://github.com/user-attachments/assets/48ab642c-3f37-4d25-bda3-70128de0009e" /><br>
+Inclui calendário interativo(com limite do ano letivo vigente) que permite selecionar apenas dias livres.
 
 ##### I04
 
-lista de espaços disponíveis(Quadra, auditório, salas de aula, peça de teatro)
+Lista de espaços disponíveis(Quadra, auditório, salas de aula, peça de teatro)
