@@ -41,6 +41,6 @@ Pré-condições: Ator tem que estar autenticado no sistema e acessar os dados d
 ## Interfaces
 
 #### I01
-<img width="574" height="481" alt="image" src="https://github.com/user-attachments/assets/2e1925ed-cef1-4e28-9ea6-22c563e58ca4" /><br>
-by Begnis  
-Será exibida estas informações do aluno: nome, matrícula, curso, turno e semestre, acima dos dados é exibida uma lista com 4 botões nessa respectiva ordem: pagos, vencidas, a vencer e gerar pagamento.  
+<img width="599" height="502" alt="image" src="https://github.com/user-attachments/assets/4f10f5ab-ac0a-42ef-aaf5-1c27b06c7ad3" /><br>
+
+Será exibida estas informações do aluno: nome, matrícula, curso, turno e semestre, acima dos dados é exibida uma lista com 4 botões nessa respectiva ordem: pagos, vencidas, a vencer, gerar pagamento e cobrar.  
