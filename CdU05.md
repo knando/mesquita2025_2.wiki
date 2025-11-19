@@ -3,7 +3,7 @@
 Descrição: Este caso de uso descreve o processo de cadastro de eventos  
 Ator principal: secretário
 
-## Fluxo principal
+### Fluxo principal
 
 
 1: Usuário acessa a página e seleciona a opção de cadastrar evento[A01][A02][I01]  
@@ -13,7 +13,7 @@ Ator principal: secretário
 5: Usuário seleciona membros internos da instituição para participação, seleciona o espaço[I04] do evento, insere a descrição do evento e anexa documentos para o roteiro do evento. Usuário clica em salvar.  
 6: Sistema envia e-mail para usuários listados, salva todas as informações e retorna mensagem indicando sucesso [E02].  
 
-## Fluxo alternativo
+### Fluxo alternativo
 
 ##### A01
 
@@ -33,7 +33,7 @@ Ator – secretário
 3: usuário descreve o motivo e confirma o cancelamento  
 4: Sistema notifica usuários listados no evento, além de disponibilizar as datas para novos eventos
 
-## Fluxo de exceção
+### Fluxo de exceção
 
 ##### E01
 
@@ -43,7 +43,7 @@ Ator – secretário
 
 1: No passo 6, caso ocorra algum erro ao salvar o usuário é informado e retorna ao passo 5.
 
-## Interfaces
+### Interfaces
 
 ##### I01
 <img width="487" height="482" alt="image" src="https://github.com/user-attachments/assets/206d64c4-c279-4915-8d18-aa702c9a4a63" /><br>
