@@ -1,6 +1,6 @@
 Este diagrama de classe considera uma estrutura MVC com uso de Java e Spring JPA.  
 
-<img width="95%" height="95%" alt="classDiagram" src="https://github.com/user-attachments/assets/568cbbd1-f2aa-4072-a110-3d3e4c9e5388" />
+<img width="100%" height="100%" alt="classDiagram" src="https://github.com/user-attachments/assets/568cbbd1-f2aa-4072-a110-3d3e4c9e5388" />
 
 Abaixo os pacotes separadamente:  
 
